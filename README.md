@@ -4,6 +4,9 @@
 Wiki Graph is a graph-based interface for reseraching articles and finding realted topics. <a href="https://kendreaditya.github.io/wiki-graph/">Try it here!</a>
 </p>
 
+<video align="center" src="public\wiki-graph.mov"></video>
+
+
 # 📝 Table of Contents
 
 - [Architecture](#architecture)
