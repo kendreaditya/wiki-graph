@@ -4,7 +4,7 @@
 Wiki Graph is a graph-based interface for reseraching articles and finding realted topics. <a href="https://kendreaditya.github.io/wiki-graph/">Try it here!</a>
 </p>
 
-<video align="center" src="public\wiki-graph.mov"></video>
+https://github.com/kendreaditya/wiki-graph/assets/16512017/3100eb9a-525d-48c4-8b01-0a56b4585057
 
 
 # 📝 Table of Contents
